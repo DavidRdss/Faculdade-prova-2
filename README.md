@@ -103,3 +103,13 @@ O banco é criado automaticamente e não é versionado no Git. Ele permanece sal
     ├── package.json
     ├── .env.example
     └── .gitignore
+
+
+## Verificação automática
+
+O projeto possui verificações simples com os recursos nativos do Node.js:
+
+    npm run check
+    npm test
+
+O teste de integração inicia o servidor, verifica a rota de saúde, cria um registro com POST, consulta o histórico com GET e testa uma requisição inválida. O GitHub Actions executa essas verificações em cada push e pull request.
